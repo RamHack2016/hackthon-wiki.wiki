@@ -1,4 +1,4 @@
-Welcome to the hackthon-wiki wiki!
+Have fun and feel free to contribute!
 
 Basic Setup
 * Unity
